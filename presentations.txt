@@ -1,0 +1,48 @@
+OS MEM
+
+Linux:
+    Paging, transperent pages with large sizes, kernel manages memory, minimize cpu latency 
+    Uses cells and nodes to have large cpu bandwidth
+    MMU
+    Broad support with opensource 
+
+Chrome OS:
+    Based on linux and used for school
+    Cloud based with ZRam and Tab configs
+    Runs on chrome books and has very secure restricitons
+
+Haiku OS:
+    Built in C++ from scratch
+    Uses paging and LRU and paging for memory management
+    
+Tails OS:
+    Privacy ad anonymtiy for usb and secure loading for security
+    Amnesic Design with Paging with physical ram only
+    On closing, ram is fully cleaned and wiped
+
+AIOS:
+    AI Native OS probabilistic reasoning
+    Memory Manager
+    Compressed blocks with memory limiting for agents
+
+Linux Fedora:
+    Uses Virtual memory and on demand paging using modern paging algorithims
+    Page faults
+    LRU Cache
+    Containter based Virtualiztion for easy virtual env creation
+
+Windows OS:
+    Windows uses paging and faults
+    MMU and other enhancemnets are added as new tech features
+    Offers lots of diagnostics tools such as task manager etc...
+
+Temple OS:
+    - Third temple from the Bible
+
+VX WORKS:
+    - Embeded system in robots.
+    - First fit segmentation.
+
+Appolo:
+    - Embeded memory with fixedd priorities
+    - Back swtiching
